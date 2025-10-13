@@ -6,6 +6,7 @@ import Login from './components/Login';
 import ForgotPassword from './components/ForgotPassword';
 import PropertyList from './components/PropertyList';
 import AddProperty from './components/AddProperty';
+import EditProperty from './components/EditProperty';
 import './App.css';
 
 const ProtectedRoute: React.FC<{ children: React.ReactNode }> = ({ children }) => {
@@ -62,6 +63,14 @@ const App: React.FC = () => {
                 element={
                   <ProtectedRoute>
                     <AddProperty />
+                  </ProtectedRoute>
+                }
+              />
+              <Route
+                path="/edit-property/:id"
+                element={
+                  <ProtectedRoute>
+                    <EditProperty />
                   </ProtectedRoute>
                 }
               />
